@@ -84,6 +84,7 @@ Contributions are always welcome!
 
 See `contributing.md` for ways to get started.
 
+Please note that my username(githubdex59) isn't the one commiting because of reasons, I don't know what because this is the first time I've used github in a while
 
 ## License
 
